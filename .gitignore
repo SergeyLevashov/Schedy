@@ -1,0 +1,6 @@
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+/server/ML/config/*
+!/server/ML/config/.gitkeep
